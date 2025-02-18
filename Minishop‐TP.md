@@ -1,0 +1,1 @@
+The [Minishop-TP](https://github.com/gtbu/Typesetter5-Plugins/blob/main/Minishop-0.6.zip) - addon is a fork of an old GPL-Minishop for Gpeasy. It offers only fundamental functions. 
