@@ -1,0 +1,1 @@
+[Notoserif](https://github.com/gtbu/Typesetter5-Plugins/blob/main/notoserif.zip) is a Google Noto Serif Plugin
