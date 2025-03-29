@@ -1,0 +1,1 @@
+[Material Icons](materialicons07.zip) is a plugin of [Material Design Iconic Font](https://zavoloklom.github.io/material-design-iconic-font/index.html).
